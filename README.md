@@ -28,7 +28,7 @@
   <p><em>v3, recorded on GNOME Shell 50: speed scaling, the flame-corona halo, the comet-fire trail with ember sparks, and click ripples.</em></p>
 </div>
 
-<!-- VIDEO -->🎬 **Video walkthrough:** coming soon
+🎬 **Video walkthrough:** https://youtu.be/Sk-60DeOsd8
 
 ---
 
